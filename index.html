@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Mathis Ciprin | BTS SIO SLAM</title>
+    <!-- Intégration de Tailwind CSS pour le style -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Styles personnalisés pour le menu déroulant */
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        /* Animation pour le bouton retour en haut */
+        #btn-back-to-top {
+            transition: opacity 0.3s, visibility 0.3s;
+        }
+
+        /* Augmente proportionnellement la police (et les espacements) sur tout le site */
+        html {
+            font-size: 112.5%;
+            /* Passe la base de 16px à 18px */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-slate-900 text-white z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#accueil" class="text-xl font-bold tracking-wider text-blue-400">MATHIS CIPRIN</a>
+
+                <!-- Menu Desktop -->
+                <ul class="hidden md:flex space-x-1">
+                    <li class="dropdown relative">
+                        <a href="#accueil" class="px-3 py-2 hover:text-blue-400 transition block">Accueil</a>
+                        <ul class="dropdown-menu absolute hidden bg-slate-800 w-48 rounded shadow-xl py-2 mt-0">
+                            <li><a href="#presentation" class="block px-4 py-2 hover:bg-slate-700">Présentation</a></li>
+                            <li><a href="#qui-suis-je" class="block px-4 py-2 hover:bg-slate-700">Qui suis-je ?</a></li>
+                            <li><a href="#bts-sio" class="block px-4 py-2 hover:bg-slate-700">BTS SIO</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown relative">
+                        <a href="#stages" class="px-3 py-2 hover:text-blue-400 transition block">Stages</a>
+                        <ul class="dropdown-menu absolute hidden bg-slate-800 w-48 rounded shadow-xl py-2 mt-0">
+                            <li><a href="#stage-1ere-annee" class="block px-4 py-2 hover:bg-slate-700">Stage 1ère
+                                    année</a></li>
+                            <li><a href="#stage-2nde-annee" class="block px-4 py-2 hover:bg-slate-700">Stage 2nde
+                                    année</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown relative">
+                        <a href="#competences" class="px-3 py-2 hover:text-blue-400 transition block">Compétences</a>
+                        <ul class="dropdown-menu absolute hidden bg-slate-800 w-56 rounded shadow-xl py-2 mt-0">
+                            <li><a href="#dev-web-app" class="block px-4 py-2 hover:bg-slate-700">Développement Web &
+                                    App</a></li>
+                            <li><a href="#outils-env" class="block px-4 py-2 hover:bg-slate-700">Outils &
+                                    Environnement</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#projets" class="px-3 py-2 hover:text-blue-400 transition block">Projets</a>
+                    </li>
+                    <li class="dropdown relative">
+                        <a href="#veille" class="px-3 py-2 hover:text-blue-400 transition block">Veille</a>
+                        <ul class="dropdown-menu absolute hidden bg-slate-800 w-64 rounded shadow-xl py-2 mt-0">
+                            <li><a href="#veille-technologique" class="block px-4 py-2 hover:bg-slate-700">Veille
+                                    Technologique</a></li>
+                            <li><a href="#veille-cybersecurite" class="block px-4 py-2 hover:bg-slate-700">Veille
+                                    Cybersécurité</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown relative">
+                        <a href="#certifications"
+                            class="px-3 py-2 hover:text-blue-400 transition block">Certifications</a>
+                        <ul class="dropdown-menu absolute hidden bg-slate-800 w-48 rounded shadow-xl py-2 mt-0">
+                            <li><a href="#pix" class="block px-4 py-2 hover:bg-slate-700">PIX</a></li>
+                            <li><a href="#openclassroom" class="block px-4 py-2 hover:bg-slate-700">OpenClassrooms</a>
+                            </li>
+                            <li><a href="#voltaire" class="block px-4 py-2 hover:bg-slate-700">Voltaire</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#uxui" class="px-3 py-2 hover:text-blue-400 transition block">UX UI</a></li>
+                    <li><a href="#contact"
+                            class="px-3 py-2 bg-blue-600 hover:bg-blue-500 rounded ml-2 transition block">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+        <!-- Section Accueil -->
+        <section id="accueil" class="bg-slate-800 text-white py-20 text-center px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-5xl font-bold mb-4">Bienvenue sur mon portfolio !</h1>
+                <h2 class="text-2xl text-blue-400 font-light mb-8">BTS SIO</h2>
+            </div>
+        </section>
+
+        <!-- Container principal pour le contenu -->
+        <div class="max-w-6xl mx-auto px-4 py-12 space-y-20">
+
+            <!-- Section Présentation / À propos -->
+            <section id="presentation" class="scroll-mt-24">
+                <div class="grid md:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-800 mb-6 border-b-4 border-blue-500 pb-2 inline-block">
+                            Présentation</h2>
+                        <div class="prose text-gray-600 space-y-4">
+                            <p>
+                                Bonjour,<br>
+                                Bienvenue sur mon portfolio.
+                                Je suis actuellement étudiant au lycée Sainte-Marie de Joinville-le-Pont, en seconde
+                                année de BTS SIO (Services Informatiques aux Organisations) spécialité SLAM (Solutions
+                                Logicielles et Applications Métiers), qui veut dire la programmation informatique.
+                            </p>
+
+                            <h3 id="qui-suis-je" class="text-xl font-bold text-slate-800 mt-6 pt-4 scroll-mt-24">Qui
+                                suis-je ?</h3>
+                            <p>
+                                Je m'appelle Mathis Ciprin, j'ai 20 ans et j'habite dans la ville de Courtry dans le
+                                département de la Seine-et-Marne.
+                                Passionné d'animations 2D et 3D et de nouvelles technologies, je me suis naturellement
+                                tourné vers l'informatique, ce qui m'a permis d'approfondir mes connaissances et
+                                satisfaire ma curiosité.<br>
+                                Je vous invite à découvrir plus en détails mon expérience en parcourant mon portfolio
+                                qui contient mon CV et différents documents sur mes activités réalisées.
+                            </p>
+                            <div class="mt-6">
+                                <a href="assets/documents/CV/CV_Mathis_Ciprin.pdf" target="_blank"
+                                    class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded shadow transition">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                        </path>
+                                    </svg>
+                                    Consulter mon CV
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="parcours" class="bg-white p-8 rounded-xl shadow-md border border-gray-100 scroll-mt-24">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-4">Mon Parcours</h3>
+                        <p class="text-gray-600 mb-4">
+                            Diplômé d'un baccalauréat STMG, j'ai pu enfin m'orienter dans le domaine de l'informatique,
+                            ce qui correspond mieux à mes souhaits d'études et mon désir de devenir développeur de jeux
+                            vidéo.<br><br>
+                            La préparation de ce BTS m'a permis de découvrir de nombreux aspects de ce métier à travers
+                            mes projets d'études et mes stages, ce qui m'a offert la possibilité de travailler avec
+                            divers langages et outils informatiques.
+                            La spécialité SLAM que j'ai choisi me donne des basses solides pour pouvoir aborder le
+                            développement de logiciel correspondant à mes aspirations professionnelles.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section BTS SIO -->
+            <section id="bts-sio" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Le BTS SIO</h2>
+                <div class="bg-white p-8 rounded-xl shadow-sm mb-8 text-center max-w-3xl mx-auto">
+                    <p class="text-gray-600">Le BTS Services Informatiques aux Organisations apprend à exploiter des
+                        données, dispense les bases de la programmation et du développement d’applications, et apporte
+                        des enseignements sur le fonctionnement d’une entreprise. C'est un diplôme en deux ans post-bac,
+                        résolument concret, destiné à une intégration rapide sur le marché du travail.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Option SLAM -->
+                    <div class="bg-blue-50 p-8 rounded-xl border border-blue-100">
+                        <h3 class="text-2xl font-bold text-blue-800 mb-4">Option SLAM</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-4">Solutions Logicielles et Applications
+                            Métiers</p>
+                        <h4 class="font-bold mb-2">Objectifs :</h4>
+                        <ul class="list-disc list-inside text-gray-700 mb-6 space-y-1">
+                            <li>Support informatique</li>
+                            <li>Développement d'applications et de sites</li>
+                            <li>Cybersécurité des services Informatiques</li>
+                        </ul>
+                        <h4 class="font-bold mb-2">Poursuites d'études :</h4>
+                        <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                            <li>Licence mention informatique</li>
+                            <li>Licence mention informatique, mathématiques</li>
+                            <li>Licence pro applications web</li>
+                            <li>Licence pro conception et développement</li>
+                            <li>Classe préparatoire ATS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Option SISR -->
+                    <div class="bg-emerald-50 p-8 rounded-xl border border-emerald-100">
+                        <h3 class="text-2xl font-bold text-emerald-800 mb-4">Option SISR</h3>
+                        <p class="text-sm text-emerald-600 font-semibold mb-4">Solutions d'Infrastructure, Systèmes et
+                            Réseaux</p>
+                        <h4 class="font-bold mb-2">Objectifs :</h4>
+                        <ul class="list-disc list-inside text-gray-700 mb-6 space-y-1">
+                            <li>Concevoir une solution d’infrastructure réseau</li>
+                            <li>Installer, tester et déployer une solution d’infrastructure réseau</li>
+                            <li>Exploiter, dépanner et superviser une solution d’infrastructure réseau</li>
+                            <h4 class="font-bold mb-2">Poursuites d'études :</h4>
+                            <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                                <li>Administrateur systèmes et réseaux</li>
+                                <li>Licence mention informatique</li>
+                                <li>Licence pro administration et sécurité</li>
+                                <li>Licence pro systèmes d'information</li>
+                                <li>Expert en informatique (EPSI)</li>
+                            </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Stages -->
+            <section id="stages" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">Mes
+                    Expériences en Stage</h2>
+
+                <div class="space-y-12">
+                    <!-- Stage 1 -->
+                    <div id="stage-1ere-annee"
+                        class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all hover:shadow-xl scroll-mt-24">
+                        <div class="bg-slate-900 p-6 flex items-center justify-between">
+                            <h3 class="text-2xl font-bold text-white flex items-center gap-3">
+                                <span class="bg-blue-600 p-2 rounded-lg text-sm">SIO 1</span>
+                                Stage de 1ère année
+                            </h3>
+                            <span class="text-blue-400 font-mono text-sm hidden sm:block">SignalSys - 2025</span>
+                        </div>
+
+                        <div class="p-8">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div
+                                    class="bg-blue-50 rounded-xl p-6 border border-blue-100 flex flex-col justify-center">
+
+                                    <!-- Placeholder Logo -->
+                                    <div class="text-center mb-6">
+                                        <!-- <div class="bg-slate-100 w-full md:w-64 flex items-center justify-center p-8 border-r border-gray-200"> -->
+                                        <span class="block text-4xl mb-2"><img src="assets/images/logo_SignalSys.png"
+                                                class="w-12 md:w-20 lg:w-28 mx-auto" alt="Logo SignalSys" /></span>
+                                    </div>
+
+                                    <h4 class="text-blue-800 font-bold mb-4 flex items-center gap-2">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                            </path>
+                                        </svg>
+                                        Document de synthèse
+                                    </h4>
+                                    <div class="grid gap-4">
+                                        <a href="assets/documents/partie_cejm/Partie_CEJM_1ere_Note_Synthese_Mathis_Ciprin.pdf"
+                                            target="_blank"
+                                            class="flex items-center justify-center gap-3 bg-white hover:bg-blue-600 hover:text-white text-blue-700 px-5 py-3 rounded-lg border border-blue-200 shadow-sm transition-all group font-medium">
+                                            <!-- <span class="font-medium">Télécharger Synthèse CEJM</span> -->
+                                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                                </path>
+                                            </svg>
+                                            Consulter CEJM
+                                            <span
+                                                class="bg-red-100 text-red-600 px-2 py-0.5 rounded text-xs font-bold group-hover:bg-red-600 group-hover:text-white transition-colors">PDF</span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="space-y-6">
+                                    <!-- Projet réalisé -->
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-blue-600 mt-1">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-gray-500 uppercase font-bold tracking-wider">Projet
+                                                réalisé</p>
+                                            <p class="text-lg text-slate-800 font-medium leading-relaxed">Création du
+                                                site web pour l'entreprise SignalSys.</p>
+                                        </div>
+                                    </div>
+                                    <!-- Durée -->
+                                    <!-- <div class="flex items-start gap-4">
+                                        <div class="text-blue-600 mt-1">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-gray-500 uppercase font-bold tracking-wider">Durée du stage</p>
+                                            <p class="text-lg text-slate-800 font-semibold">6 semaines</p>
+                                        </div>
+                                    </div> -->
+                                    <!-- Période -->
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-blue-600 mt-1">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-gray-500 uppercase font-bold tracking-wider">Période
+                                                & Durée</p>
+                                            <p class="text-lg text-slate-800 font-semibold">Du 19 mai au 27 juin 2025 (6
+                                                semaines)</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- <div class="bg-blue-50 rounded-xl p-6 border border-blue-100 flex flex-col justify-center"> -->
+
+                                <!-- Placeholder Logo -->
+                                <!-- <div class="text-center mb-6">
+                                        <span class="block text-4xl mb-2"><img src="assets/images/logo_SignalSys.png" class="w-12 md:w-20 lg:w-28 mx-auto" alt="Logo SignalSys"></span>
+                                    </div>
+
+                                    <h4 class="text-blue-800 font-bold mb-4 flex items-center gap-2">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                        Documents de synthèse
+                                    </h4>
+                                    <div class="grid gap-4">
+                                        <a href="assets/documents/Partie_CEJM/" download class="flex items-center justify-between bg-white hover:bg-blue-600 hover:text-white text-blue-700 px-5 py-3 rounded-lg border border-blue-200 shadow-sm transition-all group">
+                                            <span class="font-medium">Télécharger Synthèse CEJM</span>
+                                            <span class="bg-red-100 text-red-600 px-2 py-0.5 rounded text-xs font-bold group-hover:bg-red-600 group-hover:text-white transition-colors">PDF</span>
+                                        </a>
+                                    </div>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stage 2 -->
+                    <div id="stage-2nde-annee"
+                        class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all hover:shadow-xl scroll-mt-24">
+                        <div class="bg-slate-900 p-6 flex items-center justify-between opacity-90">
+                            <h3 class="text-2xl font-bold text-white flex items-center gap-3">
+                                <span class="bg-emerald-600 p-2 rounded-lg text-sm">SIO 2</span>
+                                Stage de 2nde année
+                            </h3>
+                            <span class="text-emerald-400 font-mono text-sm hidden sm:block">SignalSys - 2025</span>
+                        </div>
+
+                        <div class="p-8">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div
+                                    class="bg-blue-50 rounded-xl p-6 border border-blue-100 flex flex-col justify-center">
+
+                                    <!-- Placeholder Logo -->
+                                    <div class="text-center mb-6">
+                                        <span class="block text-4xl mb-2"><img src="assets/images/logo_SignalSys.png"
+                                                class="w-12 md:w-20 lg:w-28 mx-auto" alt="Logo SignalSys" /></span>
+                                    </div>
+
+                                    <h4 class="text-blue-800 font-bold mb-4 flex items-center gap-2">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                            </path>
+                                        </svg>
+                                        Document de synthèse
+                                    </h4>
+                                    <div class="grid gap-4">
+                                        <a href="assets/documents/partie_cejm/Partie_CEJM_2nd_Note_Synthese_Mathis_Ciprin.pdf"
+                                            target="_blank"
+                                            class="w-full flex items-center justify-center gap-3 bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white py-3 rounded-xl border border-emerald-200 transition-all group font-bold">
+                                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                                </path>
+                                            </svg>
+                                            Consulter CEJM
+                                            <span
+                                                class="bg-red-100 text-red-600 px-2 py-0.5 rounded text-xs font-bold group-hover:bg-red-600 group-hover:text-white transition-colors">PDF</span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="space-y-6">
+                                    <!-- Projet réalisé -->
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-emerald-600 mt-1">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-gray-500 uppercase font-bold tracking-wider">Projet
+                                                réalisé</p>
+                                            <p class="text-lg text-slate-800 font-medium leading-relaxed">Création d'un
+                                                ETL pour l'entreprise SignalSys.</p>
+                                        </div>
+                                    </div>
+                                    <!-- Durée & Période -->
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-emerald-600 mt-1">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-gray-500 uppercase font-bold tracking-wider">Période
+                                                & Durée</p>
+                                            <p class="text-lg text-slate-800 font-semibold">10 nov. - 19 déc. 2025 (6
+                                                semaines)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- <div class="flex flex-col justify-center"> -->
+
+                                <!-- Placeholder Logo -->
+                                <!-- <div class="text-center mb-6">
+                                        <span class="block text-4xl mb-2"><img src="assets/images/logo_SignalSys.png" class="w-12 md:w-20 lg:w-28 mx-auto" alt="Logo SignalSys"></span>
+                                    </div>
+
+                                    <a href="assets/documents/Partie_CEJM/Partie_CEJM_2nd_Note_Synthèse_Mathis_Ciprin.pdf" download class="w-full flex items-center justify-center gap-3 bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white py-4 rounded-xl border border-emerald-200 transition-all font-bold">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"></path></svg>
+                                        Synthèse CEJM (PDF)
+                                    </a>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Projets Scolaires -->
+            <section id="projets" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">Projets
+                    Scolaires</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div id="maison-des-ligues"
+                        class="bg-white rounded-xl shadow-md p-6 border border-gray-100 hover:shadow-lg transition scroll-mt-24">
+                        <h3 class="text-xl font-bold mb-2 text-center">Maison des Ligues</h3>
+                        <img src="assets/images/image_sport.jpg" alt="Logo Maison des Ligues"
+                            class="w-30 h-30 mx-auto mt-4 mb-6" />
+                        <a href="assets/documents/maison_des_ligues/SIO1_Projet_M2L.pdf" target="_blank"
+                            class="block text-center text-indigo-600 border border-indigo-600 hover:bg-indigo-50 px-4 py-2 rounded transition">Voir
+                            le document</a>
+                    </div>
+                    <div id="javastocks"
+                        class="bg-white rounded-xl shadow-md p-6 border border-gray-100 hover:shadow-lg transition scroll-mt-24">
+                        <h3 class="text-xl font-bold mb-2 text-center">JavaStocks</h3>
+                        <img src="assets/images/image_stockage.jpg" alt="Image stocage" class="mx-auto mt-4 mb-9" />
+                        <a href="assets/documents/projets/Projet_Java_stocks_V5.pdf" target="_blank"
+                            class="block text-center text-orange-600 border border-orange-600 hover:bg-orange-50 px-4 py-2 rounded transition">Cahier
+                            des charges</a>
+                    </div>
+                    <div id="alpines"
+                        class="bg-white rounded-xl shadow-md p-6 border border-gray-100 hover:shadow-lg transition scroll-mt-24">
+                        <h3 class="text-xl font-bold mb-2 text-center">Aventures Alpines</h3>
+                        <img src="assets/images/image_alpes.jpg" alt="Image Alpes" class="mx-auto mt-4 mb-9" />
+                        <a href="assets/documents/projets/Projet_aventures_alpines_React_et_JS.pdf" target="_blank"
+                            class="block text-center text-cyan-600 border border-cyan-600 hover:bg-cyan-50 px-4 py-2 rounded transition">Voir
+                            le projet</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Compétences -->
+            <section id="competences" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">
+                    Compétences</h2>
+
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Développement Web & App -->
+                    <div id="dev-web-app" class="bg-white p-8 rounded-xl shadow-md border border-gray-100 scroll-mt-24">
+                        <h3 class="text-2xl font-bold text-blue-600 mb-6 flex items-center gap-3">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                            </svg>
+                            Développement Web & App
+                        </h3>
+                        <!-- <div class="space-y-4"> -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <!-- HTML 5 -->
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <!--<span class="font-bold text-slate-700">HTML/CSS</span> -->
+                                <img src="assets/images/logo_HTML5.png" alt="Logo HTML5" class="w-16 h-16" />
+                            </div>
+                            <!-- CSS 3 -->
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <img src="assets/images/logo_css.png" alt="Logo CSS3" class="w-12 h-16">
+                            </div>
+                            <!-- JavaScript -->
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <img src="assets/images/logo_javascript.png" alt="Logo JavaScript" class="w-22 h-16" />
+                            </div>
+                            <!-- React JS -->
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <img src="assets/images/logo_react_js.png" alt="Logo React JS" class="w-18 h-16" />
+                            </div>
+                            <!-- Python -->
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <!-- <img src="assets/images/logo_python_2.png" alt="Logo Python" class="w-18 h-16" /> -->
+                                <img src="assets/images/logo_python_3.png" alt="Logo Python" class="w-18 h-12" />
+                            </div>
+                            <div
+                                class="flex justify-center p-4 bg-gray-50 rounded-lg border border-gray-100 hover:border-blue-300 transition-colors">
+                                <img src="assets/images/logo_java_2.png" alt="Logo Java" class="w-18 h-14" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Outils & Environnement -->
+                    <div id="outils-env" class="bg-white p-8 rounded-xl shadow-md border border-gray-100 scroll-mt-24">
+                        <h3 class="text-2xl font-bold text-emerald-600 mb-6 flex items-center gap-3">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            Outils & Environnement
+                        </h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <!-- Git -->
+                            <div
+                                class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-lg border border-gray-100 hover:border-emerald-300 transition-colors text-center">
+                                <span class="font-bold text-slate-700">Git</span>
+                            </div>
+                            <!-- Docker -->
+                            <div
+                                class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-lg border border-gray-100 hover:border-emerald-300 transition-colors text-center">
+                                <span class="font-bold text-slate-700">Docker</span>
+                            </div>
+                            <!-- VS Code -->
+                            <div
+                                class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-lg border border-gray-100 hover:border-emerald-300 transition-colors text-center">
+                                <span class="font-bold text-slate-700">VS Code</span>
+                            </div>
+                            <!-- IntelliJ IDEA -->
+                            <div
+                                class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-lg border border-gray-100 hover:border-emerald-300 transition-colors text-center">
+                                <span class="font-bold text-slate-700">IntelliJ IDEA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Veille -->
+            <section id="veille" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">Veille
+                    Technologique & Cybersécurité</h2>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 mb-8">
+                    <h3 class="font-bold text-lg mb-2">Qu'est-ce que la veille ?</h3>
+                    <p class="text-gray-700">La veille technologique est l'observation et l'analyse de l'environnement
+                        scientifique, technique, technologique, suivies de la diffusion bien ciblée, aux responsables,
+                        des informations sélectionnées et traitées utiles à la prise de décisions stratégiques.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div id="veille-technologique"
+                        class="bg-white p-8 rounded-xl shadow-md border-t-4 border-blue-500 scroll-mt-24">
+                        <h3 class="text-2xl font-bold mb-4">Veille Technologique (Blender)</h3>
+                        <p class="text-gray-700 leading-relaxed">Observation continue des évolutions de Blender, le
+                            logiciel de modélisation 3D open-source. Je m'intéresse particulièrement aux mises à jour
+                            des moteurs de rendu (Eevee, Cycles), à l'intégration des Geometry Nodes, et aux nouvelles
+                            fonctionnalités facilitant le workflow des artistes et développeurs techniques dans le monde
+                            de l'animation.</p>
+                    </div>
+                    <div id="veille-cybersecurite"
+                        class="bg-white p-8 rounded-xl shadow-md border-t-4 border-red-500 scroll-mt-24">
+                        <h3 class="text-2xl font-bold mb-4">Veille Cybersécurité (HUD)</h3>
+                        <p class="text-gray-700 leading-relaxed">Analyse approfondie des systèmes d'Affichage Tête Haute
+                            (HUD) et de leurs implications sécuritaires. Cette veille porte sur les vulnérabilités
+                            potentielles des interfaces visuelles embarquées (dans l'automobile ou l'aéronautique), les
+                            risques d'interception de données, et les protocoles de sécurisation des affichages
+                            critiques.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Certifications -->
+            <section id="certifications" class="scroll-mt-24">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">
+                    Certifications</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div id="pix"
+                        class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 scroll-mt-24">
+                        <img src="assets/images/logo_pix.png" alt="Logo PIX" class="w-16 h-16 mx-auto mb-4" />
+                        <a href="assets/documents/Certifications/attestation-pix.pdf" target="_blank"
+                            class="text-sm text-blue-600 hover:underline">Attestation</a>
+                    </div>
+                    <div id="openclassroom"
+                        class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 scroll-mt-24">
+                        <img src="assets/images/logo_openclassrooms.png" alt="Logo OpenClassroom"
+                            class="w-22 h-16 mx-auto mb-4" />
+                        <a href="assets/documents/certifications/Certifications_OpenClaroom_Mathis_Ciprin.png"
+                            target="_blank" class="text-sm text-purple-600 hover:underline">Certificat</a>
+                    </div>
+                    <div id="voltaire"
+                        class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 scroll-mt-24">
+                        <img src="assets/images/logo_voltaire.png" alt="Logo Voltaire" class="w-16 h-16 mx-auto mb-4" />
+                        <a class="text-sm text-gray-500 italic">En cours</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section UX UI -->
+            <section id="uxui" class="bg-slate-800 text-white p-8 md:p-12 rounded-2xl shadow-xl scroll-mt-24">
+                <h2 class="text-5xl font-bold mb-8 text-blue-400">UX / UI</h2>
+                <p class="text-slate-300 leading-relaxed text-xl mb-6">
+                    L'Expérience Utilisateur (UX) et l'Interface Utilisateur (UI) sont au cœur de ma démarche de
+                    développement. Je m'attache à concevoir des applications non seulement fonctionnelles, mais aussi
+                    intuitives, esthétiques et accessibles pour l'utilisateur final.
+                </p>
+                <p class="text-slate-300 leading-relaxed text-lg">
+                    Cela passe par une réflexion approfondie sur l'ergonomie, la réalisation de maquettes de conception,
+                    et l'intégration de principes visuels cohérents. Mon intérêt pour l'animation via Blender et ma
+                    veille technologique sur les interfaces avancées (comme les HUD) nourrissent continuellement mon
+                    approche du design numérique.
+                </p>
+            </section>
+
+            <!-- Section Contact -->
+            <section id="contact" class="scroll-mt-24 pb-20">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 border-b-4 border-blue-500 pb-2 inline-block">Contact
+                </h2>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+                    <div class="bg-blue-600 text-white p-10 md:w-1/3">
+                        <h3 class="text-2xl font-bold mb-6">Parlons de vos projets !</h3>
+                        <p class="mb-8 opacity-90">N'hésitez pas à me contacter pour toute opportunité professionnelle,
+                            projet ou demande de renseignement. Je suis à votre écoute.</p>
+                        <p class="font-semibold text-lg"></p>
+                    </div>
+                    <div class="p-10 md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <a href="https://linkedin.com/in/mathis-ciprin-826aba356" target="_blank"
+                            class="p-6 border border-gray-200 rounded-xl hover:bg-blue-50 hover:border-blue-300 transition-colors flex flex-col items-center justify-center gap-2">
+                            <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                            <span class="font-bold text-slate-700">LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/matcgithhub" target="_blank"
+                            class="p-6 border border-gray-200 rounded-xl hover:bg-slate-50 hover:border-gray-400 transition-colors flex flex-col items-center justify-center gap-2">
+                            <svg class="w-8 h-8 text-slate-800" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            <span class="font-bold text-slate-700">GitHub</span>
+                        </a>
+                        <a href="https://indeed.com" target="_blank"
+                            class="p-6 border border-gray-200 rounded-xl hover:bg-blue-50 hover:border-blue-300 transition-colors flex flex-col items-center justify-center gap-2">
+                            <svg class="w-8 h-8 text-blue-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M21.733 1.487h-19.466c-1.252 0-2.267 1.014-2.267 2.266v16.494c0 1.251 1.015 2.266 2.267 2.266h19.466c1.251 0 2.267-1.015 2.267-2.266v-16.494c0-1.252-1.016-2.266-2.267-2.266zm-14.717 17.59h-3.308v-10.432h3.308v10.432zm-1.655-11.859c-1.056 0-1.912-.857-1.912-1.912s.856-1.913 1.912-1.913 1.912.857 1.912 1.913-.856 1.912-1.912 1.912zm11.666 11.859h-3.308v-5.07c0-1.21-.024-2.766-1.685-2.766-1.686 0-1.944 1.317-1.944 2.678v5.158h-3.306v-10.432h3.175v1.425h.044c.441-.836 1.519-1.716 3.123-1.716 3.34 0 3.957 2.198 3.957 5.056v5.667z" />
+                            </svg>
+                            <span class="font-bold text-slate-700">Indeed</span>
+                        </a>
+                        <a href="mailto:mathis.ciprin@gmail.com"
+                            class="p-6 border border-gray-200 rounded-xl hover:bg-emerald-50 hover:border-emerald-300 transition-colors flex flex-col items-center justify-center gap-2">
+                            <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span class="font-bold text-slate-700">E-mail</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Bouton Retour en haut -->
+    <button id="btn-back-to-top"
+        class="fixed bottom-8 right-8 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg invisible opacity-0 z-50 transition-all duration-300 transform hover:scale-110 focus:outline-none"
+        onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Retour en haut">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center mt-12">
+        <p>&copy; 2026 Mathis Ciprin - Portfolio BTS SIO SLAM. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script pour le bouton retour en haut -->
+    <script>
+        const backToTopButton = document.getElementById('btn-back-to-top');
+
+        window.onscroll = function () {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopButton.classList.remove('invisible', 'opacity-0');
+                backToTopButton.classList.add('visible', 'opacity-100');
+            } else {
+                backToTopButton.classList.remove('visible', 'opacity-100');
+                backToTopButton.classList.add('invisible', 'opacity-0');
+            }
+        };
+    </script>
+
+</body>
+
+</html>
